@@ -1,14 +1,21 @@
 [package]
 name = "twix"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
+rust-version = "1.85"
+description = "Command line tool to process Twitter (X) archive data"
+license = "MIT"
+repository = "https://github.com/jhwohlgemuth/twix"
 
 [dependencies]
-clap = { version = "4.4.2", features = ["derive", "unstable-doc"] }
-indicatif = "0.17.11"
-playwright = "0.0.20"
-rayon = "1.10.0"
-serde = { version = "1.0.188", features = ["derive"] }
-serde_json = "1.0.107"
-tokio = "1.43.0"
-uriparse = "0.6.4"
+anyhow = "1.0.105"
+chromiumoxide = "0.9.1"
+clap = { version = "4.5.31", features = ["derive"] }
+csv = "1.4.0"
+futures = "0.3.31"
+indicatif = "0.18.4"
+serde = { version = "1.0.218", features = ["derive"] }
+serde_json = "1.0.139"
+tempfile = "3"
+tokio = { version = "1.43.1", features = ["macros", "net", "rt-multi-thread", "signal", "time"] }
+url = "2.5.4"
